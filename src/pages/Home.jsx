@@ -26,7 +26,6 @@ const Home = () => {
       ...note,
       pinned: false,
       archived: false,
-      trashed: false,
       createdAt: new Date().toISOString(),
       updatedAt: null,
     };
